@@ -1,62 +1,12 @@
-ProFM	https://edge126.rcs-rds.ro/profm/profm.mp3	0
-RDS 100% Grandi Successi	https://icstream.rds.radio/rds	0
-Kiss FM	https://live.kissfm.ro:8443/kissfm.aacp	0
-GherlaFM	http://89.39.189.52:8000/stream	0
-Radio A-Tentat	https://ssl.omegahost.ro/8066/stream	0
-90s90s Eurodance	https://streams.90s90s.de/eurodance/mp3-192/streams.90s90s.de/	0
-Dance FM	https://edge126.rcs-rds.ro/profm/dancefm.mp3	0
-Radio Deejay	https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiodeejay/radiodeejay/master_ma.m3u8	0
-FM Radio Manele - Manele	https://ssl.servereradio.ro/8054/stream	0
-FM Italia Italy	http://onair7.xdevel.com:8700/listen.pls	0
-Anima Amoris Eurodance	https://amoris.sknt.ru/bible.mp3	0
-Historia ZSRR	http://stream3.polskieradio.pl:8512	0
-Kuschelrock	http://streams.radiobob.de/bob-kuschelrock/mp3-192/streams.radiobob.de/	0
-Talksport	http://radio.talksport.com/stream	0
-Radio Jackie Finesse	http://www.radiojackie.com:5873/;	0
-1LIVE DIGGI	https://wdr-1live-diggi.icecastssl.wdr.de/wdr/1live/diggi/mp3/128/stream.mp3	0
-181.FM Chloe	http://listen.livestreamingservice.com/181-chloe_128k.mp3	0
-Radio Kemonia	http://kemoniastreaming2.net:8060/stream	0
-Barock	http://stream.klassikradio.de/barock/mp3-192/www.klassikradio.de/	0
-Morow Prog Rock Radio	http://stream.fr.morow.com:8080/morow_hi.aacp	0
-Radio Linn Mix1	http://streams.radiomast.io/d0105650-c51c-4842-ae39-f97b329acd2a?token=UU9QJvCG	0
-Radio Ibiza	https://streams.radio.co/sd1bcd1376/listen	0
-Radio classique	http://radioclassique.ice.infomaniak.ch/radioclassique-high.mp3	0
-Mirage Italo Dance	https://ssl-1.radiohost.pl:9569	0
-Pure Bach	http://stream.klassikradio.de/purebach/mp3-192/www.klassikradio.de/	0
-Radio Skylab Salento	http://37.187.126.64:8000/skylab.mp3	0
-Radio Slupsk	http://91.232.4.33:8240/stream	0
-PR-2 Polskiego Radia	http://stream3.polskieradio.pl:8952	0
-Radio Chwila z Hiacynta	https://s3.slotex.pl/shoutcast/7232/stream	0
-Radiofonia	http://195.150.20.7/radiofonia	0
-Jan Pawel II w Radiach	http://stream3.polskieradio.pl:8580	0
-Radio Lolusiowe	https://s3.slotex.pl/shoutcast/7570/stream	0
-Radio	http://FFN,https://player.ffn.de/ffn.mp3	0
-Radio Wroclaw Kultura	http://stream4.nadaje.com:9230/rwkultura	0
-Soma Thistle Radio	http://ice6.somafm.com/thistle-128-aac	0
-Ringfm	http://shout.babahh.com/ringfm	0
-Radio Kujawy	http://radio.kujawy.info:9940/1	0
-Rhone FM	http://broadcast.infomaniak.ch/rhonefm-high.mp3.m3u	0
-Pure Verdi	http://stream.klassikradio.de/verdi/mp3-192/www.klassikradio.de/	0
-Caprice-Classic Rock	http://79.120.77.11:8000/rock.m3u	0
-Frequence 3-Touraine	https://frequence3.net-radio.fr/frequence3-fm37.flac	0
-Polski.FM Chicago Live	http://198.27.127.246/proxy/live?mp=/1	0
-Radio Forte	http://s1.slotex.pl:7856	0
-181.FM Highway	http://listen.livestreamingservice.com/181-highway_128k.mp3	0
-SECTOR	http://89.223.45.5:8000/nota-flac	0
-Retro80sRadio	http://158.69.227.214:8113/stream	0
-Radio Victoria	https://stream.v4.radiovictoria.pl:8076/;?type=http&nocache=4494	0
-Radio Sud	http://stream2.nadaje.com:8012/;	0
-113.fm - Relive	https://113fm-edge2.cdnstream.com/1797_128	0
-Radio Jazz	http://jazzradio.ice.infomaniak.ch/frequencejazz-high.mp3	0
-The Cheese	http://thecheese.ddns.net:8004/stream	0
-Radio FIAT	http://stream2.nadaje.com:8056/;	0
-N Radio	https://nradio.ice.infomaniak.ch/nradio-128.mp3	0
-Magic Radio	http://flac.magic-radio.net/flac	0
-Death.FM	http://hi5.death.fm/;stream.mp3	0
-Sud Radio	http://start-sud.ice.infomaniak.ch/start-sud-high.mp3	0
-Radio Hamburg	https://stream.radiohamburg.de/live/mp3-128	0
-Radio Fara	http://62.133.128.22:8000/relay	0
-Radio Rockland Main	https://tx-bauerse.sharp-stream.com/http_live.php?i=rockklassiker_instream_se_mp3	0
+ProFM	https://edge126.rcs-rds.ro/profm/profm.mp3	dB4
+RDS 100% Grandi Successi https://icstream.rds.radio/rds dB5
+Kiss FM	https://live.kissfm.ro:8443/kissfm.aacp	dB6
+GherlaFM	http://89.39.189.52:8000/stream	dB6
+Radio A-Tentat	https://ssl.omegahost.ro/8066/stream	dB3
+90s90s Eurodance	https://streams.90s90s.de/eurodance/mp3-192/streams.90s90s.de/	dB5
+Dance FM	https://edge126.rcs-rds.ro/profm/dancefm.mp3	dB2
+Radio Deejay	https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiodeejay/radiodeejay/master_ma.m3u8	dB0
+FM Radio Manele - Manele	https://ssl.servereradio.ro/8054/stream	dB5
 RFM 100	http://ais-live.cloud-services.paris:8000/rfm-wr3.mp3	0
 Radio Toksyna FM DJ Chann Bank 4 Stacja 84	http://s01.toksyna.fm:8040	0
 R.D.N. Nowy Sacz	https://stream1.dabcom.pl/rdn_ns	0
