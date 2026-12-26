@@ -7,7 +7,7 @@ Radio A-Tentat	https://ssl.omegahost.ro/8066/stream	dB3
 Dance FM	https://edge126.rcs-rds.ro/profm/dancefm.mp3	dB2
 Radio Deejay	https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiodeejay/radiodeejay/master_ma.m3u8	dB0
 FM Radio Manele - Manele	https://ssl.servereradio.ro/8054/stream	dB5
-Radio Romanian Dance	http://asculta.radioromanian.net:8100/stream/1/	0
+Radio Romanian Dance	http://asculta.radioromanian.net:8100/stream/1/	dB0
 Capital FM	http://live.capitalfm.ro:8020/;	0
 181.FM Comedy Club	http://listen.livestreamingservice.com/181-comedy_128k.mp3	0
 Life Radio Top500	https://stream.liferadio.at/top500/mp3-192/app/	0
@@ -46,7 +46,6 @@ DANCE.FM Amsterdam	https://streams.dancefm.net/mp3	0
 Nostalgia Radionomy	http://listen.radionomy.com/radio-nostalgia.m3u	0
 Bdjeurodance90s	http://bdjeurodance90s.stream.laut.fm/bdjeurodance90s	0
 Sweet FM	http://stream.sweetfm.fr:8000/dab-forever-lms	0
-Eteatru FM	https://static.srr.ro/audio/articles/3321/art-audio-1387671-tristan.mp3	0
 Wacken Nonstop	http://streams.radiobob.de/bob-wacken/mp3-192/streams.radiobob.de/	0
 Flex Radio AAC	http://stream.flex-radio.eu:8384/FlexRadioAAC	0
 Radio Bob	https://streams.radiobob.de/bob-shlive/mp3-128	0
