@@ -8,7 +8,8 @@ Dance FM	https://edge126.rcs-rds.ro/profm/dancefm.mp3	dB2
 Radio Deejay	https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiodeejay/radiodeejay/master_ma.m3u8	dB0
 FM Radio Manele - Manele	https://ssl.servereradio.ro/8054/stream	dB5
 Radio Romanian Dance	http://asculta.radioromanian.net:8100/stream/1/	dB0
-Capital FM	http://live.capitalfm.ro:8020/;	0
+Capital FM	http://live.capitalfm.ro:8020/;	dB6
+Capital FM Manele	https://ssl.omegahost.ro/8020/stream	0
 181.FM Comedy Club	http://listen.livestreamingservice.com/181-comedy_128k.mp3	0
 Life Radio Top500	https://stream.liferadio.at/top500/mp3-192/app/	0
 Radio Reporter	https://stream10.xdevel.com/audio34s975552-2039/stream/icecast.audio	0
@@ -1047,7 +1048,6 @@ MFM Radio Goldman	http://mfmwr-016.ice.infomaniak.ch/mfmwr-016.mp3	0
 Frequence 3 Gold	https://frequence3.net-radio.fr/frequence3gold.flac	0
 113.fm - Route 66	https://113fm-edge2.cdnstream.com/1755_128	0
 SECTOR Next	http://89.223.45.5:8000/next-mp3	0
-Capital FM Manele	https://ssl.omegahost.ro/8020/stream	0
 SWR 3	https://liveradio.swr.de/sw282p3/swr3/play.mp3	0
 Radio Anime24	http://91.232.4.33:7028/Stream1	0
 CRo D-dur	http://amp.cesnet.cz:8000/cro-d-dur.flac	0
